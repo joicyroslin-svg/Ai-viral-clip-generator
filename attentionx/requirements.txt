@@ -1,0 +1,19 @@
+# AttentionX - AI Viral Clip Generator
+# CPU-ONLY versions to fix WinError 4551 DLL policy block
+# From https://pytorch.org/get-started/locally/
+
+streamlit==1.38.0
+moviepy==1.0.3
+openai-whisper==20231117
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.4.1+cpu
+torchaudio==2.4.1+cpu
+numpy==1.24.0
+imageio[ffmpeg]==0.15.0
+pydub==0.25.0
+pillow==10.0.0
+
+# Note: FFmpeg bundled via imageio-ffmpeg
+# accelerate removed (unused)
+# CPU torch fixes Windows policy DLL blocks
+# Optimized: Pinned all for reproducible builds
