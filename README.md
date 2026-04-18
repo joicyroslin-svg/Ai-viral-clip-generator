@@ -4,31 +4,34 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
 
-## 🎬 Live Demo Video (Hackathon Submission)
+## 🎬 Live Demo Video 🎥
 
-**Screen Recording of Live Working App:**
+**🚀 Record your LIVE demo now:**
+1. Double-click `run_fixed.bat`
+2. Open [http://localhost:8501](http://localhost:8501)
+3. Upload video → Generate clip → Download
+4. **Win+Alt+R** (15-60s screen record)
+5. Save as `demo.mp4` in repo root
 
-**Record your demo using Windows Game Bar:**
-1. Run `run_fixed.bat` (double-click)
-2. Open http://localhost:8501
-3. Upload sample video, generate clip, download
-4. **Press Win+Alt+R** to record screen (15-60s demo)
-5. Save MP4 to repo root or upload to YouTube/Vimeo
-6. Embed below:
+**Current Status: [PLACEHOLDER - Record and replace below]**
 
-```markdown
 ![AttentionX Live Demo](demo.mp4)
-```
-**OR YouTube embed:**
-```markdown
-<iframe width=\"560\" height=\"315\" src=\"YOUR_VIDEO_URL\" frameborder=\"0\" allowfullscreen></iframe>
-```
 
-**Replace this section with your actual video! ✅**
+*No video yet? Follow steps above and push `demo.mp4` to complete!*
 
 ---
 
 ## ✨ Features
+
+- **🤖 AI Transcription** - OpenAI Whisper (tiny/base, CPU-only)
+- **🔍 Viral Analysis** - NLP heuristics detect high-engagement moments (keywords, emotion, length)
+- **✂️ Smart Editing** - MoviePy auto-generates vertical 720x1280 clips for Reels/TikTok/Shorts
+- **🎯 Viral Score** - AI engagement prediction (0-100%)
+- **💡 Auto Titles** - 5 viral title templates (shocking, listicle, trending...)
+- **⚡ Windows Optimized** - CPU PyTorch 2.4.1, Device Guard DLL bypass
+- **📱 Responsive Streamlit UI** - Modern gradients, progress bars, previews
+
+**Full pipeline: <2min on standard CPU**
 
 - **🤖 AI Transcription** - OpenAI Whisper (tiny model, CPU-optimized)
 - **🔍 Viral Analysis** - Detects high-engagement segments by speech energy/sentiment
